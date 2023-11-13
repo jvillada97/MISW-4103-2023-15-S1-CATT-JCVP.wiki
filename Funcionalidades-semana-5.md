@@ -21,8 +21,10 @@
 ### Playwright
 |Pros|Contras|
 |-------------|----------|
-|* Se encuentra documentación en la red| * No se encuentra tanta documentación en la red|
+|* Se encuentra documentación en la red| * Los eventos que se pueden usar a los elementos muchas veces son inconsistentes, funcionan en unas ocasiones y en otras no|
 |* La velocidad de ejecución de los escenarios es alta| * No utiliza un lenguaje natural|
-|* Genera video de las pruebas realizadas| * Cuando falla una prueba no se puede detener fácilmente la ejecución|
-|* Es compatible con múltiples navegadores| * Es muy dependiente de las "clases" de la página|
-|| * El tiempo para construir un escenario de prueba es alto|
+|* Genera capturas de pantalla de los eventos realizados| |
+|* Es compatible con múltiples navegadores| |
+|* Brinda un reporte muy detallado de la ejecución de las pruebas |  |
+|* Facil instalación |  |
+|* Se pueden usar JS y TS como lenguajes |  |
