@@ -14,12 +14,6 @@
 |10|Crear Tag.  | Tag.   |En este escenario se realizan los siguientes pasos: <br> *  Se ingresa correctamente a GHOST <br> * Se valida que no exista el tag <br> * Se crea el tag <br> * Se carga la lista de tag <br> * Se valida que el tag se creó correctamente. |X|X|
 |11|Editar Tag.  | Tag.   |En este escenario se realizan los siguientes pasos: <br> *  Se ingresa correctamente a GHOST <br> * Se valida que exista el tag <br> * Se modifica el tag <br> * Se carga la lista de tag <br> * Se valida que el tag se modificó correctamente. |X|X|
 |12|Eliminar Tag.  | Tag.   |En este escenario se realizan los siguientes pasos: <br> *  Se ingresa correctamente a GHOST <br> * Se valida que exista el tag <br> * Se elimina el tag <br> * Se carga la lista de tag <br> * Se valida que el tag se eliminó correctamente. |X|X|
-||||||
-||||||
-||||||
-||||||
-||||||
-||||||
-||||||
-||||||
-||||||
+|13|Editar nombre blog|Propiedades Blog. |En este escenario se realizan los siguientes pasos: <br> *  Se ingresa correctamente a GHOST <br> * Se ingresa a la opción de configuración <br> * Se cambia el nombre del blog <br> * Se valida que se cambió corectamente. |X||
+|14|Crear Miembro.  | Miembros.   |En este escenario se realizan los siguientes pasos: <br> *  Se ingresa correctamente a GHOST <br> * Se valida que no exista el miembro <br> * Se crea el miembro <br> * Se carga la lista de miembros <br> * Se valida que el miembro se creó correctamente. |X||
+|15|Eliminar Miembro.  | Miembros.   |En este escenario se realizan los siguientes pasos: <br> *  Se ingresa correctamente a GHOST <br> * Se valida que exista el miembro <br> * Se elimina el miembro <br> * Se carga la lista de miembro <br> * Se valida que el miembro se eliminó correctamente. |X||
