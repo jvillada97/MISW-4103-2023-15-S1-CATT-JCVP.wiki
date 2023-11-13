@@ -8,3 +8,21 @@
 |Tags <br> o Ver todos los tags o Ver un tag <br> o Crear un tag <br> o Editar un tag <br> o Eliminar un tag| 3 |
 |Propiedades Blog <br> o Configuraciones del Blog| 1 |
 |Miembros <br> o Crear miembros <br> o Eliminar miembros|2|
+
+### Kraken
+|Pros|Contras|
+|-------------|----------|
+|* Utiliza un lenguaje natural| * No se encuentra tanta documentación en la red|
+|* La forma de desarrollo permite definir escenarios claros de pruebas| * Consume muchos recursos de la maquina|
+|* La interacción con el navegador permite al usuario observar lo que va pasando en la prueba| * Cuando falla una prueba no se puede detener fácilmente la ejecución del siguiente feature|
+|* Permite utilizar diferentes formas de interacción con la página, por ejemplo XPath| * Es muy dependiente de las "clases" de la página|
+|* Es compatible con múltiples navegadores| * El tiempo para construir un escenario de prueba es alto|
+
+### Playwright
+|Pros|Contras|
+|-------------|----------|
+|* Se encuentra documentación en la red| * No se encuentra tanta documentación en la red|
+|* La velocidad de ejecución de los escenarios es alta| * No utiliza un lenguaje natural|
+|* Genera video de las pruebas realizadas| * Cuando falla una prueba no se puede detener fácilmente la ejecución|
+|* Es compatible con múltiples navegadores| * Es muy dependiente de las "clases" de la página|
+|| * El tiempo para construir un escenario de prueba es alto|
