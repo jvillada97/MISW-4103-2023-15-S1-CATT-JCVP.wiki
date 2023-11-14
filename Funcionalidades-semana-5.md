@@ -5,10 +5,6 @@ Nombre | Correo
 Juan Camilo Villada Peñaranda | j.villadap@uniandes.edu.co
 Carlos Andres Tiguaque Tocora | c.tiguaque@uniandes.edu.co
 
-Nombre	Correo
-Juan Camilo Villada Peñaranda	[j.villadap@uniandes.edu.co](mailto:j.villadap@uniandes.edu.co)
-Carlos Andres Tiguaque Tocora	[c.tiguaque@uniandes.edu.co](mailto:c.tiguaque@uniandes.edu.co)
-
 ### Funcionalidades a probar 
 
 |Funcionalidad|Escenarios|
