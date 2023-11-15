@@ -9,7 +9,7 @@ Carlos Andres Tiguaque Tocora | c.tiguaque@uniandes.edu.co
 
 ### Escenarios semana 6
 
-|#|Nombre Escenario| Funcionalidad| Descripción|Kraken|Cypress|
+|#|Nombre Escenario| Funcionalidad| Descripción|Kraken|Playwright|
 |-|----------------|--------------|------------|------|----------|
 |1|Validación Login. | Credenciales.   |En este escenario se realizan los siguientes pasos: <br> *  Se trata de ingresar a GHOST sin ingresa datos <br> * Se trata de ingresar a GHOST solo con el correo <br> * Se trata de ingresar a GHOST solo con la contraseña <br> * Se trata de ingresar a GHOST con un correo invalido y una contraeña valida <br> * Se ingresar a GHOST con los datos correctos. |X|X|
 |2|Publicar Post.  | Post.   |En este escenario se realizan los siguientes pasos: <br> *  Se ingresa correctamente a GHOST <br> * Se valida que no exista el post <br> * Se crea el post <br> * Se carga la lista de post <br> * Se valida que el post se creó correctamente. |X|X|
