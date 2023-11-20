@@ -1,1 +1,1 @@
-[Video Semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/c_tiguaque_uniandes_edu_co/Ebll045Q4bxFvYBDwaA5OIIBfB0GXOSvqZUlJH2KB0Gb3A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=TvAPrm)
+[Video Semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/c_tiguaque_uniandes_edu_co/Ebll045Q4bxFvYBDwaA5OIIBfB0GXOSvqZUlJH2KB0Gb3A)
