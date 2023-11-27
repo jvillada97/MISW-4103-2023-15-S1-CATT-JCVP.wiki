@@ -57,3 +57,55 @@ Carlos Andres Tiguaque Tocora | c.tiguaque@uniandes.edu.co
 |11|Editar nombre blog|Propiedades Blog. |En este escenario se realizan los siguientes pasos: <br> *  Se ingresa correctamente a GHOST <br> * Se ingresa a la opción de configuración <br> * Se genera un nombre aleatorio con ayuda de faker <br> * Se cambia el nombre del blog <br> * Se valida que se cambió corectamente.|X|
 |12|Crear Miembro Superando máximo de caracteres.|Miembros.|En este escenario se realizan los siguientes pasos: <br> *  Se ingresa correctamente a GHOST <br> * Se genera un nombre, un correo y un texto aleatorio con ayuda de faker superando en 1 caracter el máximo permitido (Pruebas de borde o frontera) <br> * Se valida que no exista el miembro <br> * Se ingresan los datos del miembro <br> * Se valida que genera error indicando que superó el máximo de caracteres de cada uno de los campos. |X|
 |13|Crear Miembro al máximo de caracteres permitidos|Miembros.|En este escenario se realizan los siguientes pasos: <br> *  Se ingresa correctamente a GHOST <br> * Se genera un nombre, un correo y un texto aleatorio con ayuda de faker con el máximo de caracteres permitidos (Pruebas de borde o frontera positivo)<br> * Se valida que no exista el miembro <br> * Se crea el miembro <br> * Se carga la lista de miembros <br> * Se valida que el miembro se creó correctamente. |X|
+
+#### PLAYWRIGHT
+
+| POOL DE DATOS A-PRIORI |
+|----------------------------------------------------------------|
+
+|#|Nombre Escenario| Funcionalidad| Descripción|Playwright|
+|-|----------------|--------------|------------|------|
+|1|Prueba el login con un correo inexistente|Credenciales|Se ingresa un correo obtenido del archivo json descargado y se intenta hacer login en la aplicación|x|
+|2|Prueba el login con una contraseña incorrecta|Credenciales|Se ingresa una contraseña obtenida del archivo json descargado y se intenta hacr login|x|
+|3|Editar el titulo de un post existente con mas de 255 caracteres|Editar post|Se ingresa un texto del archivo json obtenido y se intenta cambiar el titulo del post con dicho texto|x|
+|4|Editar el titulo de un post existente con 255 caracteres|Editar post|Se ingresa un texto del archivo json obtenido y se intenta cambiar el titulo del post con dicho texto|x|
+|5|Editar el titulo de una pagina existente con mas de 255 caracteres|Editar pagina|Se ingresa un texto del archivo json obtenido y se intenta cambiar el titulo de la pagina con dicho texto|x|
+|6|Editar el titulo de una pagina existente con 255 caracteres|Editar pagina|Se ingresa un texto del archivo json obtenido y se intenta cambiar el titulo de la pagina con dicho texto|x|
+|7|Editar el titulo de un tag existente con mas de 191 caracteres|Editar tag|Se ingresa un texto del archivo json obtenido y se intenta cambiar el titulo del tag con dicho texto|x|
+|8|Editar el titulo de un tag existente con 191 caracteres|Editar tag|Se ingresa un texto del archivo json obtenido y se intenta cambiar el titulo del tag con dicho texto|x|
+|9|Editar el "slug" de un tag existente con mas de 191 caracteres|Editar tag|Se ingresa un texto del archivo json obtenido y se intenta cambiar el "slug" del tag con dicho texto|x|
+|10|Editar el "slug" de un tag existente con 191 caracteres|Editar tag|Se ingresa un texto del archivo json obtenido y se intenta cambiar el "slug" del tag con dicho texto|x|
+
+| POOL DE DATOS (PSEUDO) ALEATORIO DINÁMICO|
+|----------------------------------------------------------------|
+
+|#|Nombre Escenario| Funcionalidad| Descripción|Playwright|
+|-|----------------|--------------|------------|------|
+|1|Editar la descripción del tag con mas de 500 caracteres |Editar tag|Se ingresa un texto obtenido de la api con Mockaroo y se intenta cambiar la descripción del slug en el tag |x|
+|2|Editar la descripción del tag con 500 caracteres |Editar tag|Se ingresa un texto obtenido de la api con Mockaroo y se intenta cambiar la descripción del slug en el tag |x|
+|3|Editar el titulo de la meta data del tag con mas de 300 caracteres |Editar tag|Se ingresa un texto obtenido de la api con Mockaroo y se intenta cambiar el titulo de la meta data del tag |x|
+|4|Editar el titulo de la meta data del tag con 300 caracteres |Editar tag|Se ingresa un texto obtenido de la api con Mockaroo y se intenta cambiar el titulo de la meta data del tag |x|
+|5|Editar la descripción de la meta data del tag con mas de 500 caracteres |Editar tag|Se ingresa un texto de la api con Mockaroo y se intenta cambiar la descripción de la meta data del tag |x|
+|6|Editar la descripción de la meta data del tag con 500 caracteres |Editar tag|Se ingresa un texto obtenido de la api con Mockaroo y se intenta cambiar la descripción de la meta data del tag |x|
+|7|Editar la url canonica de la meta data del tag con un texto aleatorio |Editar tag|Se ingresa un texto obtenido de la api con Mockaroo y se intenta cambiar la url canonica de la meta data del tag |x|
+|8|Editar la url canonica de la meta data del tag con url valida |Editar tag|Se ingresa un texto obtenido de la api con Mockaroo y se intenta cambiar la url canonica de la meta data del tag |x|
+|9|Crear nuevo miembro con una descripcion con mas de 500 caracteres |Crear miembro|Se ingresa un texto obtenido de la api con Mockaroo y se intenta crear miembro añadiendo añadiendo una descripcion con el texto del json |x|
+|10|Crear nuevo miembro con una descripcion con  500 caracteres |Crear miembro|Se ingresa un texto obtenido de la api con Mockaroo y se intenta crear miembro añadiendo añadiendo una descripcion con el texto del json |x|
+
+
+| ESCENARIO ALEATORIO|
+|----------------------------------------------------------------|
+
+|#|Nombre Escenario| Funcionalidad| Descripción|Playwright|
+|-|----------------|--------------|------------|------|
+|1|Crear un post y verificar su correcta creación añadiendo un texto aleatorio|Crear post|Se ingresa un texto obtenido aleatoriamente con faker y se intenta crear un post|x|
+|2|Editar un post existente y verificar su correcta edición con un texto aleatorio|Editar post|Se ingresa un texto obtenido aleatoriamente con faker y se intenta editar un post|x|
+|3|Eliminar un post existente y verificar su correcta eliminación|Eliminar post|Elimina el post creado usado con el texto aleatorio con faker|x|
+|4|Crear una pagina y verificar su correcta creación añadiendo un texto aleatorio|Crear pagina|Se ingresa un texto obtenido aleatoriamente con faker y se intenta crear una pagina|x|
+|5|Editar una pagina existente y verificar su correcta edición con un texto aleatorio|Editar pagina|Se ingresa un texto obtenido aleatoriamente con faker y se intenta editar una pagina|x|
+|6|Eliminar una pagina existente y verificar su correcta eliminación|Eliminar pagina|Elimina la pagina creada usada con el texto aleatorio con faker|x|
+|7|Crear un tag y verificar su correcta creación añadiendo un texto aleatorio|Crear tag|Se ingresa un texto obtenido aleatoriamente con faker y se intenta crear un tag|x|
+|8|Editar un tag existente y verificar su correcta edición con un texto aleatorio|Editar tag|Se ingresa un texto obtenido aleatoriamente con faker y se intenta editar un tag|x|
+|9|Eliminar un tag existente y verificar su correcta eliminación|Eliminar tag|Elimina el tag creado usado con el texto aleatorio con faker|x|
+|10|Prueba el login con correo y contraseña validos|Credenciales|Se intenta hacer login a ghost con las credenciales|x|
+
