@@ -8,6 +8,9 @@ Carlos Andres Tiguaque Tocora | c.tiguaque@uniandes.edu.co
 
 
 ### Escenarios semana 7
+
+Para esta semana se utilizaron 3 estrategias para la generación de pruebas con técnicas de generación de datos, en primer lugar la que se usó para semanas anteriores, que es totalmente aleatoria. Para esta se usó la dependencia faker. Para la segunda técnica, generación de datos a priori, se usó Mockaroo, en donde se crearon "schemas" de datos que luego serían descargados en formato JSON y CSV y usados en los diferentes escenarios de prueba. Para la última estrategia se utilizó también Mockaroo en donde se crearon un total de 4 API's y se hacen llamados directamente a estas para obtener datos dentro de los escenarios de prueba pseudo-aleatorios.    
+
 #### KRAKEN
 
 | POOL DE DATOS A-PRIORI |
