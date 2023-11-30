@@ -5,6 +5,25 @@ Nombre | Correo
 Juan Camilo Villada Peñaranda | j.villadap@uniandes.edu.co
 Carlos Andres Tiguaque Tocora | c.tiguaque@uniandes.edu.co
 
+### Monkey-Cypress​
+|Pros|Contras|
+|-------------|----------|
+|Puede ejecutarse en múltiples navegadores​|Las distintas versiones no tienen retrocompatibilidad​|
+|Utiliza JS que es un lenguaje fácil de entender​|Las pruebas no siguen una lógica y no tienen en cuenta el contexto del sistema​|
+|Útiles para probar escenarios en los que no hay dependencia​|Curva de aprendizaje​|
+|Lanzar ejecuciones automáticas​|Se detiene cuando encuentra un error
+|Generación de reportes con imágenes y vídeos|
+
+### Rippers
+|Pros|Contras|
+|-------------|----------|
+|Puede ejecutarse en múltiples navegadores​|Las distintas versiones no tienen retrocompatibilidad​
+|Utiliza JS que es un lenguaje fácil de entender​|Curva de aprendizaje
+|Útiles para probar escenarios en los que hay dependencia​|Se detiene cuando encuentra un error​
+|Lanzar ejecuciones automáticas​|Dificultades en la configuración de la herramienta
+|Generación de reportes con imágenes y vídeos​|
+|Se puede establecer un flujo de trabajo​|
+|Tiene mayor cobertura de funcionalidades|
 
 ### Kraken
 |Pros|Contras|
